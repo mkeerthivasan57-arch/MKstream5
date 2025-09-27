@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - MKstream</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="admin-body">
+  <header class="header">
+    <div class="logo">Admin Panel</div>
+  </header>
+
+  <main class="admin-container">
+    <section>
+      <h2>Change Password</h2>
+      <form id="passwordForm">
+        <input type="password" placeholder="New Password">
+        <button type="submit">Update</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Upload / Edit Video</h2>
+      <form id="videoForm">
+        <input type="text" placeholder="Title">
+        <input type="url" placeholder="Thumbnail URL">
+        <select id="categorySelect"></select>
+        <select id="subcategorySelect"></select>
+        <input type="url" placeholder="Video Server URL">
+        <button type="submit">Save Video</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Manage Categories</h2>
+      <form id="categoryForm">
+        <input type="text" placeholder="Category Name">
+        <button type="submit">Add Category</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Manage Subcategories</h2>
+      <form id="subcategoryForm">
+        <input type="text" placeholder="Subcategory Name">
+        <button type="submit">Add Subcategory</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Web Page Editor</h2>
+      <textarea placeholder="Edit homepage HTML..."></textarea>
+      <button>Save Changes</button>
+    </section>
+  </main>
+</body>
+</html>

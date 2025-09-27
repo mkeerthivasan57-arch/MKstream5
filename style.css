@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #0a1f44;
+  color: #fff;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #001a33;
+  padding: 10px;
+}
+.logo {
+  font-size: 1.5em;
+}
+.hamburger {
+  font-size: 1.5em;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.nav {
+  display: none;
+}
+.nav.active {
+  display: block;
+}
+.nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+.admin-btn {
+  background: skyblue;
+  color: #001a33;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  padding: 10px;
+}
+.player-container {
+  padding: 20px;
+}
+.admin-body {
+  background: #001a33;
+}
+.admin-container {
+  padding: 20px;
+}
+.admin-container h2 {
+  color: skyblue;
+}

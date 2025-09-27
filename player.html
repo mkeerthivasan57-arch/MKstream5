@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Player - MKstream</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">MKstream</div>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+    <nav class="nav" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="admin.html" class="admin-btn">Admin</a>
+    </nav>
+  </header>
+
+  <main class="player-container">
+    <video id="videoPlayer" controls>
+      <source src="sample.mp4" type="video/mp4">
+    </video>
+    <div class="player-controls">
+      <button id="downloadBtn">Download</button>
+      <select id="serverSelect"></select>
+      <select id="qualitySelect"></select>
+      <select id="subtitleSelect"></select>
+    </div>
+
+    <div id="episodes" class="episodes"></div>
+  </main>
+</body>
+</html>
